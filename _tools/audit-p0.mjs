@@ -84,13 +84,42 @@ function hasIgnore(lines, lineIdx, token) {
   return cur.includes(token) || prev.includes(token);
 }
 
+function stripCommentsPreserveLines(text) {
+  return text
+    .replace(/<!--[\s\S]*?-->/g, (m) => m.replace(/[^\n]/g, " "))
+    .replace(/\/\*[\s\S]*?\*\//g, (m) => m.replace(/[^\n]/g, " "));
+}
+
+function findEnclosingSelector(lines, lineIdx) {
+  for (let i = lineIdx; i >= 0 && i >= lineIdx - 15; i--) {
+    const line = lines[i];
+    const brace = line.indexOf("{");
+    if (brace !== -1) {
+      const sel = line.slice(0, brace).trim();
+      const first = sel.split(",")[0].trim();
+      const clsMatch = first.match(/(\.[A-Za-z0-9_-]+)/);
+      return clsMatch ? clsMatch[1] : first;
+    }
+  }
+  return "";
+}
+
+function hasFileFocusVisible(content, selector) {
+  if (!selector) return false;
+  const escaped = selector.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const re = new RegExp(`${escaped}(?:\\[[^\\]]*\\])?:focus-visible\\b`);
+  return re.test(content);
+}
+
 const files = walk(targetDir);
 const findings = [];
 
 for (const file of files) {
   const ext = path.extname(file).toLowerCase();
   const rel = path.relative(process.cwd(), file) || file;
-  const content = fs.readFileSync(file, "utf8");
+  const rawContent = fs.readFileSync(file, "utf8");
+  const content = stripCommentsPreserveLines(rawContent);
+  const rawLines = rawContent.split(/\r?\n/);
   const lines = content.split(/\r?\n/);
 
   if (MARKUP_EXT.has(ext)) {
@@ -113,7 +142,7 @@ for (const file of files) {
     // 2. p0-inline-style
     for (let i = 0; i < lines.length; i++) {
       if (!INLINE_STYLE_HTML_RE.test(lines[i])) continue;
-      if (hasIgnore(lines, i, "csp-style-ignore")) continue;
+      if (hasIgnore(rawLines, i, "csp-style-ignore")) continue;
       findings.push({
         rule: "p0-inline-style",
         severity: "error",
@@ -180,7 +209,11 @@ for (const file of files) {
   for (let i = 0; i < lines.length; i++) {
     if (!OUTLINE_NONE_RE.test(lines[i])) continue;
     const windowText = lines.slice(Math.max(0, i - 1), Math.min(lines.length, i + 3)).join(" ");
-    if (FOCUS_VISIBLE_RE.test(windowText) || hasIgnore(lines, i, "focus-ring-ignore")) continue;
+    if (FOCUS_VISIBLE_RE.test(windowText) || hasIgnore(rawLines, i, "focus-ring-ignore")) continue;
+    if (ext === ".css" || ext === ".html" || ext === ".astro" || ext === ".vue" || ext === ".svelte") {
+      const sel = findEnclosingSelector(lines, i);
+      if (hasFileFocusVisible(content, sel)) continue;
+    }
     findings.push({
       rule: "p0-outline-none-no-focus",
       severity: "error",
