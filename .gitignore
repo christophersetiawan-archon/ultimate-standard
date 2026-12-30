@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
+scratch/
+drive-sync-manifest.json
+drive-ids.json
+.env
+.env.*

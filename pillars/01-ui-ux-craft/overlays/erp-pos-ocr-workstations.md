@@ -1,0 +1,32 @@
+# Overlay: ERP Portals, Omnichannel POS & OCR Workstations
+
+Surface-specific deltas from `enterprise-erp-portal`, `omnichannel-pos-inventory`, and `ocr-document-intelligence`. Universal rules live in [../../../core/DO.md](../../../core/DO.md) and [../DO.md](../DO.md).
+
+## 1. Enterprise ERP & Procurement Portals
+
+- **Split-pane & contrast:** Prefer reflowing side-by-side master-detail panes over overlapping fixed drawers. Trap focus in modal PDF previews (e.g., Surat Jalan) and restore on `Escape`. Calibrate status badges in CIELAB/LCH with `5+` ramp steps for small text (`4+` for icons/large) and a `>= 3:1` active row rail (`4px` left bar).
+- **Keyboard-first grid & `Cmd+K`:** Put `role="grid"` directly on semantic `<table>` with roving `tabindex="0"`, `ArrowUp`/`ArrowDown`, `Home`/`End`, gated `j`/`k`/`/`/`?`, `Shift+Space`, and grid-scoped `Ctrl+A`. Build `Cmd+K` on WAI-ARIA combobox (`aria-expanded`, `aria-controls`, `aria-activedescendant`). Keep sortable headers as `<button>` inside `<th scope="col">` with `aria-sort`.
+- **Filters & batch actions:** Horizontal primary filters above table with active counts, dismissible chips, and global `Reset filters`. Reveal contextual Batch Action Bar only when `>= 1` row is checked; isolate policy/audit exceptions on partial failures with undo.
+- **PO lifecycle stepper & audit trail:** Distinct 4-stage stepper (`Pending -> Approved -> In Transit -> Received`, with `Audit Check` as explicit error step). Never loop `Received` back to `Approved`. Render chronological audit diffs (`actor`, `from -> to` chips, `tabular-nums` timestamp).
+- **Multi-currency `CurrencyConfig` & monetary inputs:** Never hardcode `Rp`/`$`/separators. Drive formatters from tenant `CurrencyConfig` (`code`, `symbol`, `symbolPosition`, `thousandsSeparator`, `decimalSeparator`, `minorUnits`, `locale`). Operate on **strings** (dynamic 3-digit grouping right-to-left, trim leading zeros, strip stray chars). Use primary sans `tabular-nums lining-nums`, `-0.015em` tracking, `justify-content: flex-end`, `min-width: 15ch` (KPI) / `12.5ch` (table) so symbols hug digits. Use `<input type="text" inputMode="numeric|decimal">` (never `<input type="number">`), `min-h-[44px]`, `text-base` (`16px` mobile).
+
+## 2. Omnichannel Multi-Branch POS & Inventory
+
+- **Touch & 4-state buttons:** Every tile, stepper, chip, row `Void`, modal `Close`, cash input, and toast button `>= 44x44px` (`48px` preferred for frequent/irreversible). Implement Idle, Pressed, Loading/Pending (disabled against double-submit), and Success/Error on Charge, Restock, Void, Refund, and Close Shift. Limit prominent accent buttons to `1-2` per view.
+- **Rapid scan & cart:** Optimistic updates `< 100 ms`; `touch-action: manipulation`; never block next tap/scan while toast/transition runs. Unified scan-or-search bar with `Enter`-to-add and HID keyboard-wedge capture heuristics; keep cart intact on unknown barcode. Persistent nonmodal Cart side rail on desktop, bottom sheet + sticky summary bar on mobile. Present tender selector (`QRIS`, `Card/EDC`, `Cash`, `Bank Transfer`), cash-tendered input, and change-due preview before committing.
+- **Stock & reconciliation:** Separate computed live stock (`InventoryCount`) from verified physical counts (`InventoryPhysicalCount`). Track explicit state transitions (`IN_STOCK` -> `SOLD`/`WASTE`/transfer) with reason and source channel (`POS`, `WA`, `Web`). Block out-of-stock adds upfront. Scope shift close to single active branch showing expected vs physical tender counts and live variance (require explicit physical entry before showing zero variance).
+- **Destructive safety:** Modal-free Undo for routine cart edits; explicit confirm modal (`Void Order`, `Issue Refund`, `Close Shift`, non-default `Cancel`, never accent style) for irreversible actions. Coalesce rapid toasts (never stack overlapping overlays). Soften pure white thumbnails inside dark manager pocket views (`#0E100F`/`#161817`/`#222523`).
+
+## 3. AI Document OCR & IDP HITL Workstations
+
+- **Confidence & 3-way match:** Show granular field, row, cell, selection-mark, and signature confidence (`tabular-nums`, text tier `High`/`Review`/`Exception`, non-color border/icon). Separate OCR legibility (`parse_confidence` / `ocr_score`) from extraction confidence (`extract_confidence`). Clear/re-tag raw model citation chips when a reviewer manually edits a value. Render PO / GRN (Surat Jalan) / Vendor Invoice side by side with tolerance bands (percentage or fixed rounding) and live `<input type="range">` threshold slider showing auto-approve vs HITL queue counts without jitter.
+- **Positive-polarity paper frame:** Render scanned pages as dark ink on matte off-white paper (`#141413` on `#DCDCD6`) even inside dark workstation chrome. Re-scope a dark `#0E100F` focus ring and `>= 3.000:1` bounding-box borders inside light paper frames (never reuse dark-theme `#D4F542` on `#DCDCD6`, `1.111:1`).
+- **Sync, editing & receipts:** Bidirectional hover/focus/click sync between normalized `[0,1]` bounding boxes and field cards. Every viewer button (zoom, rotate, fit, overlay, page) must drive real state; displayed zoom % must match CSS scale. Inline errors adjacent to field with one-click suggested fixes; preserve edited values. Gate ERP ledger posting/bulk reject behind confirmation naming document count, total amount, and target system. Emit persistent receipt (timestamp, batch ID, record count, target system) after approve/export/sync.
+- **Mobile capture:** Auto-rotate upright, crop/shadow cleanup, four-corner brackets (`>= 3:1`) with explicit step labels (`Align edges` -> `Checking glare/blur` -> `Captured`), on-device preprocessing. Single-pass compositor scan sweep only on explicit capture/OCR (no skeleton flashes on `< 1 s` switches).
+
+## Overlay Hard Bans
+
+- Never use `<input type="number">` for formatted currency, hardcode one currency symbol, or call `.toLocaleString()` without an explicit locale.
+- Never collapse `Received` back to `Approved`, execute silent partial bulk approvals, or put `aria-selected` on plain `<tr>` without `role="grid"`.
+- Never use accent styling or generic `OK`/`Yes` on destructive Void/Refund/Delete dialogs, force clicking inside a field before every barcode scan, or treat empty physical cash input as verified zero variance.
+- Never ship dead OCR viewer controls, invert scanned invoices into dark mode without positive-polarity viewing, or keep stale raw OCR citations on human-edited fields.

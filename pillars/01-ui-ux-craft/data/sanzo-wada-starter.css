@@ -1,0 +1,1867 @@
+/*
+ * Sanzo Wada Web-Ready Starter Tokens (Vol. 1 Curated — 30 Palettes x Light & Dark)
+ * Generated: 2026-12-26 from data/sanzo-wada-web-tokens.json
+ * CSP-safe: Zero inline style="" attributes required. Toggle via data-wada-palette and data-theme on :root.
+ * Every text pair verified >= 4.5:1 WCAG 2.1 (floored) & |APCA Lc| >= 60; controls & focus rings >= 3.0:1.
+ * Usage: <html data-wada-palette="wada-v1-139" data-theme="light">
+ */
+
+/* wada-v1-139 — SaaS & Developer Tools | light | Source: Salvia Blue (#97ACC8), Deep Indigo (#051230), Neutral Gray (#B6BFC1) */
+:root[data-wada-palette="wada-v1-139"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F7FBFC;
+  --wada-bg-surface: #EFF3F4;
+  --wada-bg-elevated: #FDFFFF;
+  --wada-text-primary: #0E1420;
+  --wada-text-muted: #626B6C;
+  --wada-accent-primary: #051230;
+  --wada-accent-primary-ink: #F9FAFD;
+  --wada-accent-secondary: #7589A4;
+  --wada-border-subtle: #DBE1E2;
+  --wada-border-control: #7E8789;
+  --wada-focus-ring: #051230;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-139"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.004 212.5);
+    --wada-bg-surface: oklch(0.962 0.005 212.5);
+    --wada-bg-elevated: oklch(0.998 0.002 212.5);
+    --wada-text-primary: oklch(0.192 0.025 263.0);
+    --wada-text-muted: oklch(0.520 0.010 212.5);
+    --wada-accent-primary: oklch(0.192 0.063 263.0);
+    --wada-accent-primary-ink: oklch(0.985 0.004 263.0);
+    --wada-accent-secondary: oklch(0.624 0.047 255.7);
+    --wada-border-subtle: oklch(0.905 0.006 212.5);
+    --wada-border-control: oklch(0.616 0.010 212.5);
+    --wada-focus-ring: oklch(0.192 0.063 263.0);
+  }
+}
+
+/* wada-v1-139 — SaaS & Developer Tools | dark | Source: Salvia Blue (#97ACC8), Deep Indigo (#051230), Neutral Gray (#B6BFC1) */
+:root[data-wada-palette="wada-v1-139"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0A0D0D;
+  --wada-bg-surface: #131717;
+  --wada-bg-elevated: #1E2122;
+  --wada-text-primary: #DFE9EB;
+  --wada-text-muted: #B6BFC1;
+  --wada-accent-primary: #A1B7DF;
+  --wada-accent-primary-ink: #07090E;
+  --wada-accent-secondary: #97ACC8;
+  --wada-border-subtle: #2A2D2E;
+  --wada-border-control: #B6BFC1;
+  --wada-focus-ring: #61759A;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-139"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.005 212.5);
+    --wada-bg-surface: oklch(0.200 0.005 212.5);
+    --wada-bg-elevated: oklch(0.245 0.006 212.5);
+    --wada-text-primary: oklch(0.926 0.010 212.5);
+    --wada-text-muted: oklch(0.798 0.010 212.5);
+    --wada-accent-primary: oklch(0.776 0.063 263.0);
+    --wada-accent-primary-ink: oklch(0.140 0.012 263.0);
+    --wada-accent-secondary: oklch(0.738 0.047 255.7);
+    --wada-border-subtle: oklch(0.295 0.006 212.5);
+    --wada-border-control: oklch(0.798 0.010 212.5);
+    --wada-focus-ring: oklch(0.560 0.063 263.0);
+  }
+}
+
+/* wada-v1-151 — SaaS & Developer Tools | light | Source: Sulpher Yellow (#F5ECC2), Yellow Orange (#F99D1B), Vandar Poel's Blue (#064F6E) */
+:root[data-wada-palette="wada-v1-151"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #FBFAF4;
+  --wada-bg-surface: #F4F3EC;
+  --wada-bg-elevated: #FFFEFC;
+  --wada-text-primary: #23323B;
+  --wada-text-muted: #6D6959;
+  --wada-accent-primary: #9A5E00;
+  --wada-accent-primary-ink: #FCFAF7;
+  --wada-accent-secondary: #064F6E;
+  --wada-border-subtle: #E2E0D7;
+  --wada-border-control: #8A887A;
+  --wada-focus-ring: #B77000;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-151"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.008 97.3);
+    --wada-bg-surface: oklch(0.962 0.009 97.3);
+    --wada-bg-elevated: oklch(0.998 0.003 97.3);
+    --wada-text-primary: oklch(0.308 0.025 234.2);
+    --wada-text-muted: oklch(0.520 0.025 97.3);
+    --wada-accent-primary: oklch(0.536 0.118 67.2);
+    --wada-accent-primary-ink: oklch(0.985 0.004 67.2);
+    --wada-accent-secondary: oklch(0.404 0.082 234.2);
+    --wada-border-subtle: oklch(0.905 0.012 97.3);
+    --wada-border-control: oklch(0.624 0.020 97.3);
+    --wada-focus-ring: oklch(0.608 0.134 67.2);
+  }
+}
+
+/* wada-v1-151 — SaaS & Developer Tools | dark | Source: Sulpher Yellow (#F5ECC2), Yellow Orange (#F99D1B), Vandar Poel's Blue (#064F6E) */
+:root[data-wada-palette="wada-v1-151"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0D0C08;
+  --wada-bg-surface: #171611;
+  --wada-bg-elevated: #22211B;
+  --wada-text-primary: #EEEBDE;
+  --wada-text-muted: #EFEBDB;
+  --wada-accent-primary: #F5A74C;
+  --wada-accent-primary-ink: #0C0805;
+  --wada-accent-secondary: #5794B7;
+  --wada-border-subtle: #2E2D27;
+  --wada-border-control: #EEEBDD;
+  --wada-focus-ring: #F0A246;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-151"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.009 97.3);
+    --wada-bg-surface: oklch(0.200 0.010 97.3);
+    --wada-bg-elevated: oklch(0.245 0.011 97.3);
+    --wada-text-primary: oklch(0.940 0.018 97.3);
+    --wada-text-muted: oklch(0.940 0.022 97.3);
+    --wada-accent-primary: oklch(0.788 0.140 67.2);
+    --wada-accent-primary-ink: oklch(0.140 0.012 67.2);
+    --wada-accent-secondary: oklch(0.640 0.082 234.2);
+    --wada-border-subtle: oklch(0.295 0.011 97.3);
+    --wada-border-control: oklch(0.940 0.020 97.3);
+    --wada-focus-ring: oklch(0.772 0.140 67.2);
+  }
+}
+
+/* wada-v1-168 — SaaS & Developer Tools | light | Source: Lemon Yellow (#F8ED43), Vandar Poel's Blue (#064F6E), Veronia Purple (#8C4C62) */
+:root[data-wada-palette="wada-v1-168"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F5FBFF;
+  --wada-bg-surface: #EAF4FA;
+  --wada-bg-elevated: #FEFEFF;
+  --wada-text-primary: #23323B;
+  --wada-text-muted: #3C4B54;
+  --wada-accent-primary: #756E00;
+  --wada-accent-primary-ink: #FAFAF7;
+  --wada-accent-secondary: #8C4C62;
+  --wada-border-subtle: #D5E2EA;
+  --wada-border-control: #3E4B52;
+  --wada-focus-ring: #898100;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-168"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.008 234.2);
+    --wada-bg-surface: oklch(0.962 0.013 234.2);
+    --wada-bg-elevated: oklch(0.998 0.001 234.2);
+    --wada-text-primary: oklch(0.308 0.025 234.2);
+    --wada-text-muted: oklch(0.404 0.025 234.2);
+    --wada-accent-primary: oklch(0.528 0.112 105.6);
+    --wada-accent-primary-ink: oklch(0.985 0.004 105.6);
+    --wada-accent-secondary: oklch(0.500 0.090 358.9);
+    --wada-border-subtle: oklch(0.905 0.017 234.2);
+    --wada-border-control: oklch(0.404 0.020 234.2);
+    --wada-focus-ring: oklch(0.592 0.126 105.6);
+  }
+}
+
+/* wada-v1-168 — SaaS & Developer Tools | dark | Source: Lemon Yellow (#F8ED43), Vandar Poel's Blue (#064F6E), Veronia Purple (#8C4C62) */
+:root[data-wada-palette="wada-v1-168"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #070D11;
+  --wada-bg-surface: #0F171C;
+  --wada-bg-elevated: #192227;
+  --wada-text-primary: #DAE7EF;
+  --wada-text-muted: #A9B9C2;
+  --wada-accent-primary: #F4EC77;
+  --wada-accent-primary-ink: #0A0905;
+  --wada-accent-secondary: #BE7990;
+  --wada-border-subtle: #252E33;
+  --wada-border-control: #5E6B73;
+  --wada-focus-ring: #F4EC77;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-168"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.014 234.2);
+    --wada-bg-surface: oklch(0.200 0.015 234.2);
+    --wada-bg-elevated: oklch(0.245 0.016 234.2);
+    --wada-text-primary: oklch(0.920 0.018 234.2);
+    --wada-text-muted: oklch(0.776 0.022 234.2);
+    --wada-accent-primary: oklch(0.927 0.140 105.6);
+    --wada-accent-primary-ink: oklch(0.140 0.012 105.6);
+    --wada-accent-secondary: oklch(0.656 0.090 358.9);
+    --wada-border-subtle: oklch(0.295 0.016 234.2);
+    --wada-border-control: oklch(0.520 0.020 234.2);
+    --wada-focus-ring: oklch(0.927 0.140 105.6);
+  }
+}
+
+/* wada-v1-192 — SaaS & Developer Tools | light | Source: Cream Yellow (#FDBF68), Vandyke Brown (#4B3317), Deep Violet / Plumbeous (#70727C) */
+:root[data-wada-palette="wada-v1-192"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F9FAFD;
+  --wada-bg-surface: #F1F2F6;
+  --wada-bg-elevated: #FEFEFF;
+  --wada-text-primary: #372C21;
+  --wada-text-muted: #676973;
+  --wada-accent-primary: #946200;
+  --wada-accent-primary-ink: #FCFAF7;
+  --wada-accent-secondary: #4B3317;
+  --wada-border-subtle: #DEDFE4;
+  --wada-border-control: #70727C;
+  --wada-focus-ring: #AC7304;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-192"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.004 276.9);
+    --wada-bg-surface: oklch(0.962 0.005 276.9);
+    --wada-bg-elevated: oklch(0.998 0.001 276.9);
+    --wada-text-primary: oklch(0.303 0.025 68.4);
+    --wada-text-muted: oklch(0.522 0.016 276.9);
+    --wada-accent-primary: oklch(0.536 0.114 73.9);
+    --wada-accent-primary-ink: oklch(0.985 0.004 73.9);
+    --wada-accent-secondary: oklch(0.343 0.054 68.4);
+    --wada-border-subtle: oklch(0.905 0.006 276.9);
+    --wada-border-control: oklch(0.554 0.016 276.9);
+    --wada-focus-ring: oklch(0.600 0.126 73.9);
+  }
+}
+
+/* wada-v1-192 — SaaS & Developer Tools | dark | Source: Cream Yellow (#FDBF68), Vandyke Brown (#4B3317), Deep Violet / Plumbeous (#70727C) */
+:root[data-wada-palette="wada-v1-192"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0C0C0E;
+  --wada-bg-surface: #151618;
+  --wada-bg-elevated: #202023;
+  --wada-text-primary: #E5E7F2;
+  --wada-text-muted: #B4B6C1;
+  --wada-accent-primary: #FDBF68;
+  --wada-accent-primary-ink: #0C0805;
+  --wada-accent-secondary: #A5896B;
+  --wada-border-subtle: #2C2C2F;
+  --wada-border-control: #70727C;
+  --wada-focus-ring: #FDBF68;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-192"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.005 276.9);
+    --wada-bg-surface: oklch(0.200 0.005 276.9);
+    --wada-bg-elevated: oklch(0.245 0.006 276.9);
+    --wada-text-primary: oklch(0.930 0.016 276.9);
+    --wada-text-muted: oklch(0.778 0.016 276.9);
+    --wada-accent-primary: oklch(0.844 0.126 73.9);
+    --wada-accent-primary-ink: oklch(0.140 0.012 73.9);
+    --wada-accent-secondary: oklch(0.648 0.054 68.4);
+    --wada-border-subtle: oklch(0.295 0.006 276.9);
+    --wada-border-control: oklch(0.554 0.016 276.9);
+    --wada-focus-ring: oklch(0.844 0.126 73.9);
+  }
+}
+
+/* wada-v1-229 — SaaS & Developer Tools | light | Source: Golden Yellow (#F3A257), Deep Slate Olive (#253122), Neutral Gray (#B6BFC1) */
+:root[data-wada-palette="wada-v1-229"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F7FBFC;
+  --wada-bg-surface: #EFF3F4;
+  --wada-bg-elevated: #FDFFFF;
+  --wada-text-primary: #273024;
+  --wada-text-muted: #626B6C;
+  --wada-accent-primary: #9F5A00;
+  --wada-accent-primary-ink: #FCF9F7;
+  --wada-accent-secondary: #253122;
+  --wada-border-subtle: #DBE1E2;
+  --wada-border-control: #7E8789;
+  --wada-focus-ring: #BA6D18;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-229"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.004 212.5);
+    --wada-bg-surface: oklch(0.962 0.005 212.5);
+    --wada-bg-elevated: oklch(0.998 0.002 212.5);
+    --wada-text-primary: oklch(0.297 0.025 139.4);
+    --wada-text-muted: oklch(0.520 0.010 212.5);
+    --wada-accent-primary: oklch(0.536 0.124 61.6);
+    --wada-accent-primary-ink: oklch(0.985 0.004 61.6);
+    --wada-accent-secondary: oklch(0.297 0.031 139.4);
+    --wada-border-subtle: oklch(0.905 0.006 212.5);
+    --wada-border-control: oklch(0.616 0.010 212.5);
+    --wada-focus-ring: oklch(0.608 0.132 61.6);
+  }
+}
+
+/* wada-v1-229 — SaaS & Developer Tools | dark | Source: Golden Yellow (#F3A257), Deep Slate Olive (#253122), Neutral Gray (#B6BFC1) */
+:root[data-wada-palette="wada-v1-229"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0A0D0D;
+  --wada-bg-surface: #131717;
+  --wada-bg-elevated: #1E2122;
+  --wada-text-primary: #DFE9EB;
+  --wada-text-muted: #B6BFC1;
+  --wada-accent-primary: #F6A55A;
+  --wada-accent-primary-ink: #0D0805;
+  --wada-accent-secondary: #83917F;
+  --wada-border-subtle: #2A2D2E;
+  --wada-border-control: #B6BFC1;
+  --wada-focus-ring: #F3A257;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-229"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.005 212.5);
+    --wada-bg-surface: oklch(0.200 0.005 212.5);
+    --wada-bg-elevated: oklch(0.245 0.006 212.5);
+    --wada-text-primary: oklch(0.926 0.010 212.5);
+    --wada-text-muted: oklch(0.798 0.010 212.5);
+    --wada-accent-primary: oklch(0.786 0.132 61.6);
+    --wada-accent-primary-ink: oklch(0.140 0.012 61.6);
+    --wada-accent-secondary: oklch(0.640 0.031 139.4);
+    --wada-border-subtle: oklch(0.295 0.006 212.5);
+    --wada-border-control: oklch(0.798 0.010 212.5);
+    --wada-focus-ring: oklch(0.778 0.132 61.6);
+  }
+}
+
+/* wada-v1-207 — B2B / ERP & Operations | light | Source: Sudan Brown (#A36752), Glaucous Green (#B4CDC2), Black (#111314) */
+:root[data-wada-palette="wada-v1-207"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F7FBFC;
+  --wada-bg-surface: #EFF3F5;
+  --wada-bg-elevated: #FEFFFF;
+  --wada-text-primary: #111314;
+  --wada-text-muted: #111314;
+  --wada-accent-primary: #995E49;
+  --wada-accent-primary-ink: #FDF9F8;
+  --wada-accent-secondary: #748B81;
+  --wada-border-subtle: #DCE0E3;
+  --wada-border-control: #111314;
+  --wada-focus-ring: #A36752;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-207"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.004 229.0);
+    --wada-bg-surface: oklch(0.962 0.005 229.0);
+    --wada-bg-elevated: oklch(0.998 0.001 229.0);
+    --wada-text-primary: oklch(0.185 0.004 229.0);
+    --wada-text-muted: oklch(0.185 0.004 229.0);
+    --wada-accent-primary: oklch(0.542 0.084 40.0);
+    --wada-accent-primary-ink: oklch(0.985 0.004 40.0);
+    --wada-accent-secondary: oklch(0.616 0.031 167.3);
+    --wada-border-subtle: oklch(0.905 0.006 229.0);
+    --wada-border-control: oklch(0.185 0.004 229.0);
+    --wada-focus-ring: oklch(0.574 0.084 40.0);
+  }
+}
+
+/* wada-v1-207 — B2B / ERP & Operations | dark | Source: Sudan Brown (#A36752), Glaucous Green (#B4CDC2), Black (#111314) */
+:root[data-wada-palette="wada-v1-207"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0A0D0E;
+  --wada-bg-surface: #141718;
+  --wada-bg-elevated: #1E2123;
+  --wada-text-primary: #E5E8E9;
+  --wada-text-muted: #B6B9BA;
+  --wada-accent-primary: #EAA992;
+  --wada-accent-primary-ink: #0E0806;
+  --wada-accent-secondary: #B4CDC2;
+  --wada-border-subtle: #2A2D2F;
+  --wada-border-control: #67696B;
+  --wada-focus-ring: #A36752;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-207"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.005 229.0);
+    --wada-bg-surface: oklch(0.200 0.005 229.0);
+    --wada-bg-elevated: oklch(0.245 0.006 229.0);
+    --wada-text-primary: oklch(0.928 0.004 229.0);
+    --wada-text-muted: oklch(0.784 0.004 229.0);
+    --wada-accent-primary: oklch(0.790 0.084 40.0);
+    --wada-accent-primary-ink: oklch(0.140 0.012 40.0);
+    --wada-accent-secondary: oklch(0.826 0.031 167.3);
+    --wada-border-subtle: oklch(0.295 0.006 229.0);
+    --wada-border-control: oklch(0.520 0.004 229.0);
+    --wada-focus-ring: oklch(0.574 0.084 40.0);
+  }
+}
+
+/* wada-v1-202 — B2B / ERP & Operations | light | Source: Turquoise Green (#B5DECC), Cobalt Green (#96D1AA), Slate Color (#34454C) */
+:root[data-wada-palette="wada-v1-202"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F7FBFC;
+  --wada-bg-surface: #EFF3F5;
+  --wada-bg-elevated: #FEFFFF;
+  --wada-text-primary: #223239;
+  --wada-text-muted: #34454C;
+  --wada-accent-primary: #3E7754;
+  --wada-accent-primary-ink: #F8FBF9;
+  --wada-accent-secondary: #688F7F;
+  --wada-border-subtle: #DCE0E3;
+  --wada-border-control: #37444A;
+  --wada-focus-ring: #548C68;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-202"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.004 225.0);
+    --wada-bg-surface: oklch(0.962 0.005 225.0);
+    --wada-bg-elevated: oklch(0.998 0.001 225.0);
+    --wada-text-primary: oklch(0.307 0.025 225.0);
+    --wada-text-muted: oklch(0.379 0.025 225.0);
+    --wada-accent-primary: oklch(0.520 0.082 155.2);
+    --wada-accent-primary-ink: oklch(0.985 0.004 155.2);
+    --wada-accent-secondary: oklch(0.616 0.050 166.7);
+    --wada-border-subtle: oklch(0.905 0.006 225.0);
+    --wada-border-control: oklch(0.379 0.020 225.0);
+    --wada-focus-ring: oklch(0.592 0.082 155.2);
+  }
+}
+
+/* wada-v1-202 — B2B / ERP & Operations | dark | Source: Turquoise Green (#B5DECC), Cobalt Green (#96D1AA), Slate Color (#34454C) */
+:root[data-wada-palette="wada-v1-202"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0A0D0E;
+  --wada-bg-surface: #141718;
+  --wada-bg-elevated: #1E2122;
+  --wada-text-primary: #DBEAF0;
+  --wada-text-muted: #A8B9C1;
+  --wada-accent-primary: #96D1AA;
+  --wada-accent-primary-ink: #060B07;
+  --wada-accent-secondary: #B5DECC;
+  --wada-border-subtle: #2A2D2F;
+  --wada-border-control: #5D6C72;
+  --wada-focus-ring: #96D1AA;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-202"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.005 225.0);
+    --wada-bg-surface: oklch(0.200 0.005 225.0);
+    --wada-bg-elevated: oklch(0.245 0.006 225.0);
+    --wada-text-primary: oklch(0.928 0.018 225.0);
+    --wada-text-muted: oklch(0.776 0.022 225.0);
+    --wada-accent-primary: oklch(0.810 0.082 155.2);
+    --wada-accent-primary-ink: oklch(0.140 0.012 155.2);
+    --wada-accent-secondary: oklch(0.866 0.050 166.7);
+    --wada-border-subtle: oklch(0.295 0.006 225.0);
+    --wada-border-control: oklch(0.520 0.020 225.0);
+    --wada-focus-ring: oklch(0.810 0.082 155.2);
+  }
+}
+
+/* wada-v1-216 — B2B / ERP & Operations | light | Source: Jasper Red (#EB5324), Green (#489B6E), Black (#111314) */
+:root[data-wada-palette="wada-v1-216"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F7FBFC;
+  --wada-bg-surface: #EFF3F5;
+  --wada-bg-elevated: #FEFFFF;
+  --wada-text-primary: #111314;
+  --wada-text-muted: #111314;
+  --wada-accent-primary: #BB4421;
+  --wada-accent-primary-ink: #FDF9F8;
+  --wada-accent-secondary: #439669;
+  --wada-border-subtle: #DCE0E3;
+  --wada-border-control: #111314;
+  --wada-focus-ring: #D45B39;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-216"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.004 229.0);
+    --wada-bg-surface: oklch(0.962 0.005 229.0);
+    --wada-bg-elevated: oklch(0.998 0.001 229.0);
+    --wada-text-primary: oklch(0.185 0.004 229.0);
+    --wada-text-muted: oklch(0.185 0.004 229.0);
+    --wada-accent-primary: oklch(0.547 0.160 36.6);
+    --wada-accent-primary-ink: oklch(0.985 0.004 36.6);
+    --wada-accent-secondary: oklch(0.609 0.107 157.5);
+    --wada-border-subtle: oklch(0.905 0.006 229.0);
+    --wada-border-control: oklch(0.185 0.004 229.0);
+    --wada-focus-ring: oklch(0.619 0.160 36.6);
+  }
+}
+
+/* wada-v1-216 — B2B / ERP & Operations | dark | Source: Jasper Red (#EB5324), Green (#489B6E), Black (#111314) */
+:root[data-wada-palette="wada-v1-216"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0A0D0E;
+  --wada-bg-surface: #141718;
+  --wada-bg-elevated: #1E2123;
+  --wada-text-primary: #E5E8E9;
+  --wada-text-muted: #B6B9BA;
+  --wada-accent-primary: #FF9F84;
+  --wada-accent-primary-ink: #0E0806;
+  --wada-accent-secondary: #4B9D70;
+  --wada-border-subtle: #2A2D2F;
+  --wada-border-control: #67696B;
+  --wada-focus-ring: #D36A4C;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-216"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.005 229.0);
+    --wada-bg-surface: oklch(0.200 0.005 229.0);
+    --wada-bg-elevated: oklch(0.245 0.006 229.0);
+    --wada-text-primary: oklch(0.928 0.004 229.0);
+    --wada-text-muted: oklch(0.784 0.004 229.0);
+    --wada-accent-primary: oklch(0.795 0.121 36.6);
+    --wada-accent-primary-ink: oklch(0.140 0.012 36.6);
+    --wada-accent-secondary: oklch(0.633 0.107 157.5);
+    --wada-border-subtle: oklch(0.295 0.006 229.0);
+    --wada-border-control: oklch(0.520 0.004 229.0);
+    --wada-focus-ring: oklch(0.643 0.140 36.6);
+  }
+}
+
+/* wada-v1-303 — B2B / ERP & Operations | light | Source: Naples Yellow (#FBE6A0), Peach Red (#F15A30), Deep Slate Olive (#253122), Neutral Gray (#B6BFC1) */
+:root[data-wada-palette="wada-v1-303"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F7FBFC;
+  --wada-bg-surface: #EFF3F4;
+  --wada-bg-elevated: #FDFFFF;
+  --wada-text-primary: #273024;
+  --wada-text-muted: #626B6C;
+  --wada-accent-primary: #BC4524;
+  --wada-accent-primary-ink: #FDF9F8;
+  --wada-accent-secondary: #9A8642;
+  --wada-border-subtle: #DBE1E2;
+  --wada-border-control: #7E8789;
+  --wada-focus-ring: #D25939;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-303"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.004 212.5);
+    --wada-bg-surface: oklch(0.962 0.005 212.5);
+    --wada-bg-elevated: oklch(0.998 0.002 212.5);
+    --wada-text-primary: oklch(0.297 0.025 139.4);
+    --wada-text-muted: oklch(0.520 0.010 212.5);
+    --wada-accent-primary: oklch(0.549 0.160 36.0);
+    --wada-accent-primary-ink: oklch(0.985 0.004 36.0);
+    --wada-accent-secondary: oklch(0.624 0.091 93.4);
+    --wada-border-subtle: oklch(0.905 0.006 212.5);
+    --wada-border-control: oklch(0.616 0.010 212.5);
+    --wada-focus-ring: oklch(0.613 0.160 36.0);
+  }
+}
+
+/* wada-v1-303 — B2B / ERP & Operations | dark | Source: Naples Yellow (#FBE6A0), Peach Red (#F15A30), Deep Slate Olive (#253122), Neutral Gray (#B6BFC1) */
+:root[data-wada-palette="wada-v1-303"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0A0D0D;
+  --wada-bg-surface: #131717;
+  --wada-bg-elevated: #1E2122;
+  --wada-text-primary: #DFE9EB;
+  --wada-text-muted: #B6BFC1;
+  --wada-accent-primary: #FF9D82;
+  --wada-accent-primary-ink: #0E0806;
+  --wada-accent-secondary: #FBE6A0;
+  --wada-border-subtle: #2A2D2E;
+  --wada-border-control: #B6BFC1;
+  --wada-focus-ring: #DA7053;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-303"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.005 212.5);
+    --wada-bg-surface: oklch(0.200 0.005 212.5);
+    --wada-bg-elevated: oklch(0.245 0.006 212.5);
+    --wada-text-primary: oklch(0.926 0.010 212.5);
+    --wada-text-muted: oklch(0.798 0.010 212.5);
+    --wada-accent-primary: oklch(0.789 0.124 36.0);
+    --wada-accent-primary-ink: oklch(0.140 0.012 36.0);
+    --wada-accent-secondary: oklch(0.926 0.091 93.4);
+    --wada-border-subtle: oklch(0.295 0.006 212.5);
+    --wada-border-control: oklch(0.798 0.010 212.5);
+    --wada-focus-ring: oklch(0.661 0.140 36.0);
+  }
+}
+
+/* wada-v1-340 — B2B / ERP & Operations | light | Source: Peach Red (#F15A30), Sea Green (#00B49B), Neutral Gray (#B6BFC1), Black (#111314) */
+:root[data-wada-palette="wada-v1-340"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F7FBFC;
+  --wada-bg-surface: #EFF3F5;
+  --wada-bg-elevated: #FEFFFF;
+  --wada-text-primary: #111314;
+  --wada-text-muted: #111314;
+  --wada-accent-primary: #BC4524;
+  --wada-accent-primary-ink: #FDF9F8;
+  --wada-accent-secondary: #009883;
+  --wada-border-subtle: #DCE0E3;
+  --wada-border-control: #111314;
+  --wada-focus-ring: #D25939;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-340"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.004 229.0);
+    --wada-bg-surface: oklch(0.962 0.005 229.0);
+    --wada-bg-elevated: oklch(0.998 0.001 229.0);
+    --wada-text-primary: oklch(0.185 0.004 229.0);
+    --wada-text-muted: oklch(0.185 0.004 229.0);
+    --wada-accent-primary: oklch(0.549 0.160 36.0);
+    --wada-accent-primary-ink: oklch(0.985 0.004 36.0);
+    --wada-accent-secondary: oklch(0.608 0.112 178.0);
+    --wada-border-subtle: oklch(0.905 0.006 229.0);
+    --wada-border-control: oklch(0.185 0.004 229.0);
+    --wada-focus-ring: oklch(0.613 0.160 36.0);
+  }
+}
+
+/* wada-v1-340 — B2B / ERP & Operations | dark | Source: Peach Red (#F15A30), Sea Green (#00B49B), Neutral Gray (#B6BFC1), Black (#111314) */
+:root[data-wada-palette="wada-v1-340"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0A0D0E;
+  --wada-bg-surface: #141718;
+  --wada-bg-elevated: #1E2123;
+  --wada-text-primary: #E5E8E9;
+  --wada-text-muted: #B6B9BA;
+  --wada-accent-primary: #FF9D82;
+  --wada-accent-primary-ink: #0E0806;
+  --wada-accent-secondary: #00B49B;
+  --wada-border-subtle: #2A2D2F;
+  --wada-border-control: #67696B;
+  --wada-focus-ring: #DA7053;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-340"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.005 229.0);
+    --wada-bg-surface: oklch(0.200 0.005 229.0);
+    --wada-bg-elevated: oklch(0.245 0.006 229.0);
+    --wada-text-primary: oklch(0.928 0.004 229.0);
+    --wada-text-muted: oklch(0.784 0.004 229.0);
+    --wada-accent-primary: oklch(0.789 0.124 36.0);
+    --wada-accent-primary-ink: oklch(0.140 0.012 36.0);
+    --wada-accent-secondary: oklch(0.689 0.127 178.0);
+    --wada-border-subtle: oklch(0.295 0.006 229.0);
+    --wada-border-control: oklch(0.520 0.004 229.0);
+    --wada-focus-ring: oklch(0.661 0.140 36.0);
+  }
+}
+
+/* wada-v1-084 — Editorial & Digital Agency | light | Source: Seashell Pink (#FDD4BD), Deep Slate Green (#112F2C) */
+:root[data-wada-palette="wada-v1-084"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F7FBFB;
+  --wada-bg-surface: #EEF4F3;
+  --wada-bg-elevated: #FDFFFF;
+  --wada-text-primary: #1A2D2B;
+  --wada-text-muted: #1A2D2B;
+  --wada-accent-primary: #886450;
+  --wada-accent-primary-ink: #FCF9F8;
+  --wada-accent-secondary: #112F2C;
+  --wada-border-subtle: #DAE1E0;
+  --wada-border-control: #1E2D2B;
+  --wada-focus-ring: #9E7964;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-084"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.005 186.6);
+    --wada-bg-surface: oklch(0.962 0.006 186.6);
+    --wada-bg-elevated: oklch(0.998 0.002 186.6);
+    --wada-text-primary: oklch(0.281 0.025 186.6);
+    --wada-text-muted: oklch(0.281 0.025 186.6);
+    --wada-accent-primary: oklch(0.536 0.056 51.0);
+    --wada-accent-primary-ink: oklch(0.985 0.004 51.0);
+    --wada-accent-secondary: oklch(0.281 0.036 186.6);
+    --wada-border-subtle: oklch(0.905 0.008 186.6);
+    --wada-border-control: oklch(0.281 0.020 186.6);
+    --wada-focus-ring: oklch(0.608 0.056 51.0);
+  }
+}
+
+/* wada-v1-084 — Editorial & Digital Agency | dark | Source: Seashell Pink (#FDD4BD), Deep Slate Green (#112F2C) */
+:root[data-wada-palette="wada-v1-084"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #090D0D;
+  --wada-bg-surface: #131716;
+  --wada-bg-elevated: #1D2221;
+  --wada-text-primary: #D8E9E6;
+  --wada-text-muted: #A7BBB8;
+  --wada-accent-primary: #FDD4BD;
+  --wada-accent-primary-ink: #0D0805;
+  --wada-accent-secondary: #749490;
+  --wada-border-subtle: #292E2D;
+  --wada-border-control: #5C6D6B;
+  --wada-focus-ring: #FDD4BD;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-084"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.006 186.6);
+    --wada-bg-surface: oklch(0.200 0.007 186.6);
+    --wada-bg-elevated: oklch(0.245 0.007 186.6);
+    --wada-text-primary: oklch(0.920 0.018 186.6);
+    --wada-text-muted: oklch(0.776 0.022 186.6);
+    --wada-accent-primary: oklch(0.899 0.056 51.0);
+    --wada-accent-primary-ink: oklch(0.140 0.012 51.0);
+    --wada-accent-secondary: oklch(0.640 0.036 186.6);
+    --wada-border-subtle: oklch(0.295 0.007 186.6);
+    --wada-border-control: oklch(0.520 0.020 186.6);
+    --wada-focus-ring: oklch(0.899 0.056 51.0);
+  }
+}
+
+/* wada-v1-113 — Editorial & Digital Agency | light | Source: Seashell Pink (#FDD4BD), Vandyke Brown (#4B3317) */
+:root[data-wada-palette="wada-v1-113"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #FEF9F5;
+  --wada-bg-surface: #F6F1EC;
+  --wada-bg-elevated: #FFFEFD;
+  --wada-text-primary: #372C21;
+  --wada-text-muted: #41362B;
+  --wada-accent-primary: #886450;
+  --wada-accent-primary-ink: #FCF9F8;
+  --wada-accent-secondary: #4B3317;
+  --wada-border-subtle: #E5DED8;
+  --wada-border-control: #40372E;
+  --wada-focus-ring: #9C7762;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-113"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.008 68.4);
+    --wada-bg-surface: oklch(0.962 0.009 68.4);
+    --wada-bg-elevated: oklch(0.998 0.001 68.4);
+    --wada-text-primary: oklch(0.303 0.025 68.4);
+    --wada-text-muted: oklch(0.343 0.025 68.4);
+    --wada-accent-primary: oklch(0.536 0.056 51.0);
+    --wada-accent-primary-ink: oklch(0.985 0.004 51.0);
+    --wada-accent-secondary: oklch(0.343 0.054 68.4);
+    --wada-border-subtle: oklch(0.905 0.011 68.4);
+    --wada-border-control: oklch(0.343 0.020 68.4);
+    --wada-focus-ring: oklch(0.600 0.056 51.0);
+  }
+}
+
+/* wada-v1-113 — Editorial & Digital Agency | dark | Source: Seashell Pink (#FDD4BD), Vandyke Brown (#4B3317) */
+:root[data-wada-palette="wada-v1-113"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0F0C08;
+  --wada-bg-surface: #191511;
+  --wada-bg-elevated: #24201B;
+  --wada-text-primary: #F0E5DB;
+  --wada-text-muted: #C2B6AA;
+  --wada-accent-primary: #FDD4BD;
+  --wada-accent-primary-ink: #0D0805;
+  --wada-accent-secondary: #A5896B;
+  --wada-border-subtle: #302C27;
+  --wada-border-control: #71675D;
+  --wada-focus-ring: #FDD4BD;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-113"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.009 68.4);
+    --wada-bg-surface: oklch(0.200 0.010 68.4);
+    --wada-bg-elevated: oklch(0.245 0.011 68.4);
+    --wada-text-primary: oklch(0.928 0.018 68.4);
+    --wada-text-muted: oklch(0.784 0.022 68.4);
+    --wada-accent-primary: oklch(0.899 0.056 51.0);
+    --wada-accent-primary-ink: oklch(0.140 0.012 51.0);
+    --wada-accent-secondary: oklch(0.648 0.054 68.4);
+    --wada-border-subtle: oklch(0.295 0.011 68.4);
+    --wada-border-control: oklch(0.520 0.020 68.4);
+    --wada-focus-ring: oklch(0.899 0.056 51.0);
+  }
+}
+
+/* wada-v1-112 — Editorial & Digital Agency | light | Source: Grenadine Pink (#F48067), Black (#111314) */
+:root[data-wada-palette="wada-v1-112"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F7FBFC;
+  --wada-bg-surface: #EFF3F5;
+  --wada-bg-elevated: #FEFFFF;
+  --wada-text-primary: #111314;
+  --wada-text-muted: #111314;
+  --wada-accent-primary: #B84A34;
+  --wada-accent-primary-ink: #FDF9F8;
+  --wada-accent-secondary: #03151D;
+  --wada-border-subtle: #DCE0E3;
+  --wada-border-control: #111314;
+  --wada-focus-ring: #CE5E46;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-112"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.004 229.0);
+    --wada-bg-surface: oklch(0.962 0.005 229.0);
+    --wada-bg-elevated: oklch(0.998 0.001 229.0);
+    --wada-text-primary: oklch(0.185 0.004 229.0);
+    --wada-text-muted: oklch(0.185 0.004 229.0);
+    --wada-accent-primary: oklch(0.552 0.148 33.4);
+    --wada-accent-primary-ink: oklch(0.985 0.004 33.4);
+    --wada-accent-secondary: oklch(0.185 0.030 229.0);
+    --wada-border-subtle: oklch(0.905 0.006 229.0);
+    --wada-border-control: oklch(0.185 0.004 229.0);
+    --wada-focus-ring: oklch(0.616 0.148 33.4);
+  }
+}
+
+/* wada-v1-112 — Editorial & Digital Agency | dark | Source: Grenadine Pink (#F48067), Black (#111314) */
+:root[data-wada-palette="wada-v1-112"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0A0D0E;
+  --wada-bg-surface: #141718;
+  --wada-bg-elevated: #1E2123;
+  --wada-text-primary: #E5E8E9;
+  --wada-text-muted: #B6B9BA;
+  --wada-accent-primary: #FF9C86;
+  --wada-accent-primary-ink: #0E0806;
+  --wada-accent-secondary: #7C939D;
+  --wada-border-subtle: #2A2D2F;
+  --wada-border-control: #67696B;
+  --wada-focus-ring: #F1836B;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-112"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.005 229.0);
+    --wada-bg-surface: oklch(0.200 0.005 229.0);
+    --wada-bg-elevated: oklch(0.245 0.006 229.0);
+    --wada-text-primary: oklch(0.928 0.004 229.0);
+    --wada-text-muted: oklch(0.784 0.004 229.0);
+    --wada-accent-primary: oklch(0.789 0.123 33.4);
+    --wada-accent-primary-ink: oklch(0.140 0.012 33.4);
+    --wada-accent-secondary: oklch(0.648 0.030 229.0);
+    --wada-border-subtle: oklch(0.295 0.006 229.0);
+    --wada-border-control: oklch(0.520 0.004 229.0);
+    --wada-focus-ring: oklch(0.725 0.140 33.4);
+  }
+}
+
+/* wada-v1-046 — Editorial & Digital Agency | light | Source: Orange (#F37420), Black (#111314) */
+:root[data-wada-palette="wada-v1-046"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F7FBFC;
+  --wada-bg-surface: #EFF3F5;
+  --wada-bg-elevated: #FEFFFF;
+  --wada-text-primary: #111314;
+  --wada-text-muted: #111314;
+  --wada-accent-primary: #B24E00;
+  --wada-accent-primary-ink: #FCF9F8;
+  --wada-accent-secondary: #03151D;
+  --wada-border-subtle: #DCE0E3;
+  --wada-border-control: #111314;
+  --wada-focus-ring: #CF6015;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-046"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.004 229.0);
+    --wada-bg-surface: oklch(0.962 0.005 229.0);
+    --wada-bg-elevated: oklch(0.998 0.001 229.0);
+    --wada-text-primary: oklch(0.185 0.004 229.0);
+    --wada-text-muted: oklch(0.185 0.004 229.0);
+    --wada-accent-primary: oklch(0.544 0.148 48.0);
+    --wada-accent-primary-ink: oklch(0.985 0.004 48.0);
+    --wada-accent-secondary: oklch(0.185 0.030 229.0);
+    --wada-border-subtle: oklch(0.905 0.006 229.0);
+    --wada-border-control: oklch(0.185 0.004 229.0);
+    --wada-focus-ring: oklch(0.616 0.160 48.0);
+  }
+}
+
+/* wada-v1-046 — Editorial & Digital Agency | dark | Source: Orange (#F37420), Black (#111314) */
+:root[data-wada-palette="wada-v1-046"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0A0D0E;
+  --wada-bg-surface: #141718;
+  --wada-bg-elevated: #1E2123;
+  --wada-text-primary: #E5E8E9;
+  --wada-text-muted: #B6B9BA;
+  --wada-accent-primary: #FFA170;
+  --wada-accent-primary-ink: #0D0806;
+  --wada-accent-secondary: #7C939D;
+  --wada-border-subtle: #2A2D2F;
+  --wada-border-control: #67696B;
+  --wada-focus-ring: #E3804A;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-046"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.005 229.0);
+    --wada-bg-surface: oklch(0.200 0.005 229.0);
+    --wada-bg-elevated: oklch(0.245 0.006 229.0);
+    --wada-text-primary: oklch(0.928 0.004 229.0);
+    --wada-text-muted: oklch(0.784 0.004 229.0);
+    --wada-accent-primary: oklch(0.794 0.129 48.0);
+    --wada-accent-primary-ink: oklch(0.140 0.012 48.0);
+    --wada-accent-secondary: oklch(0.648 0.030 229.0);
+    --wada-border-subtle: oklch(0.295 0.006 229.0);
+    --wada-border-control: oklch(0.520 0.004 229.0);
+    --wada-focus-ring: oklch(0.698 0.140 48.0);
+  }
+}
+
+/* wada-v1-018 — Editorial & Digital Agency | light | Source: Fawn (#D1B0A7), Dusky Madder Violet (#4E1D4C) */
+:root[data-wada-palette="wada-v1-018"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #FEF9F7;
+  --wada-bg-surface: #F7F1EF;
+  --wada-bg-elevated: #FFFEFE;
+  --wada-text-primary: #372B36;
+  --wada-text-muted: #796661;
+  --wada-accent-primary: #4E1D4C;
+  --wada-accent-primary-ink: #FCF9FB;
+  --wada-accent-secondary: #9E7F77;
+  --wada-border-subtle: #E5DEDC;
+  --wada-border-control: #93837F;
+  --wada-focus-ring: #4E1D4C;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-018"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.006 35.7);
+    --wada-bg-surface: oklch(0.962 0.007 35.7);
+    --wada-bg-elevated: oklch(0.998 0.001 35.7);
+    --wada-text-primary: oklch(0.308 0.025 329.2);
+    --wada-text-muted: oklch(0.528 0.025 35.7);
+    --wada-accent-primary: oklch(0.324 0.099 329.2);
+    --wada-accent-primary-ink: oklch(0.985 0.004 329.2);
+    --wada-accent-secondary: oklch(0.624 0.041 35.7);
+    --wada-border-subtle: oklch(0.905 0.009 35.7);
+    --wada-border-control: oklch(0.624 0.020 35.7);
+    --wada-focus-ring: oklch(0.324 0.099 329.2);
+  }
+}
+
+/* wada-v1-018 — Editorial & Digital Agency | dark | Source: Fawn (#D1B0A7), Dusky Madder Violet (#4E1D4C) */
+:root[data-wada-palette="wada-v1-018"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0F0B0A;
+  --wada-bg-surface: #191514;
+  --wada-bg-elevated: #241F1E;
+  --wada-text-primary: #F3E3DF;
+  --wada-text-muted: #C6B4AF;
+  --wada-accent-primary: #DFA4DA;
+  --wada-accent-primary-ink: #0C080C;
+  --wada-accent-secondary: #D1B0A7;
+  --wada-border-subtle: #302B2A;
+  --wada-border-control: #C5B4B0;
+  --wada-focus-ring: #976193;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-018"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.007 35.7);
+    --wada-bg-surface: oklch(0.200 0.007 35.7);
+    --wada-bg-elevated: oklch(0.245 0.008 35.7);
+    --wada-text-primary: oklch(0.928 0.018 35.7);
+    --wada-text-muted: oklch(0.784 0.022 35.7);
+    --wada-accent-primary: oklch(0.792 0.099 329.2);
+    --wada-accent-primary-ink: oklch(0.140 0.012 329.2);
+    --wada-accent-secondary: oklch(0.784 0.041 35.7);
+    --wada-border-subtle: oklch(0.295 0.008 35.7);
+    --wada-border-control: oklch(0.784 0.020 35.7);
+    --wada-focus-ring: oklch(0.568 0.099 329.2);
+  }
+}
+
+/* wada-v1-266 — E-Commerce & Craft Retail | light | Source: Spectrum Red (#E31F26), Ivory Buff (#EBD3A2), Rainette Green (#8FA071), Benzol Green (#00978D) */
+:root[data-wada-palette="wada-v1-266"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F9FBF4;
+  --wada-bg-surface: #F1F4EC;
+  --wada-bg-elevated: #FEFFFC;
+  --wada-text-primary: #3D2D2B;
+  --wada-text-muted: #666C5C;
+  --wada-accent-primary: #BE433C;
+  --wada-accent-primary-ink: #FDF9F9;
+  --wada-accent-secondary: #00978D;
+  --wada-border-subtle: #DDE1D7;
+  --wada-border-control: #82877A;
+  --wada-focus-ring: #CA4D46;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-266"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.010 124.3);
+    --wada-bg-surface: oklch(0.962 0.011 124.3);
+    --wada-bg-elevated: oklch(0.998 0.004 124.3);
+    --wada-text-primary: oklch(0.314 0.025 26.7);
+    --wada-text-muted: oklch(0.520 0.025 124.3);
+    --wada-accent-primary: oklch(0.554 0.160 26.7);
+    --wada-accent-primary-ink: oklch(0.985 0.004 26.7);
+    --wada-accent-secondary: oklch(0.609 0.107 186.6);
+    --wada-border-subtle: oklch(0.905 0.014 124.3);
+    --wada-border-control: oklch(0.616 0.020 124.3);
+    --wada-focus-ring: oklch(0.586 0.160 26.7);
+  }
+}
+
+/* wada-v1-266 — E-Commerce & Craft Retail | dark | Source: Spectrum Red (#E31F26), Ivory Buff (#EBD3A2), Rainette Green (#8FA071), Benzol Green (#00978D) */
+:root[data-wada-palette="wada-v1-266"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0B0D08;
+  --wada-bg-surface: #151711;
+  --wada-bg-elevated: #1F221B;
+  --wada-text-primary: #E2E7DA;
+  --wada-text-muted: #B3B9AA;
+  --wada-accent-primary: #FF9D93;
+  --wada-accent-primary-ink: #0E0707;
+  --wada-accent-secondary: #189E94;
+  --wada-border-subtle: #2B2E27;
+  --wada-border-control: #959B8D;
+  --wada-focus-ring: #C1564D;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-266"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.012 124.3);
+    --wada-bg-surface: oklch(0.200 0.013 124.3);
+    --wada-bg-elevated: oklch(0.245 0.013 124.3);
+    --wada-text-primary: oklch(0.920 0.018 124.3);
+    --wada-text-muted: oklch(0.776 0.022 124.3);
+    --wada-accent-primary: oklch(0.794 0.118 26.7);
+    --wada-accent-primary-ink: oklch(0.140 0.012 26.7);
+    --wada-accent-secondary: oklch(0.633 0.107 186.6);
+    --wada-border-subtle: oklch(0.295 0.013 124.3);
+    --wada-border-control: oklch(0.680 0.020 124.3);
+    --wada-focus-ring: oklch(0.586 0.140 26.7);
+  }
+}
+
+/* wada-v1-301 — E-Commerce & Craft Retail | light | Source: Spectrum Red (#E31F26), Ivory Buff (#EBD3A2), Rainette Green (#8FA071), Aconite Violet (#A36AA5) */
+:root[data-wada-palette="wada-v1-301"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F9FBF4;
+  --wada-bg-surface: #F1F4EC;
+  --wada-bg-elevated: #FEFFFC;
+  --wada-text-primary: #3D2D2B;
+  --wada-text-muted: #666C5C;
+  --wada-accent-primary: #BE433C;
+  --wada-accent-primary-ink: #FDF9F9;
+  --wada-accent-secondary: #A36AA5;
+  --wada-border-subtle: #DDE1D7;
+  --wada-border-control: #82877A;
+  --wada-focus-ring: #CA4D46;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-301"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.010 124.3);
+    --wada-bg-surface: oklch(0.962 0.011 124.3);
+    --wada-bg-elevated: oklch(0.998 0.004 124.3);
+    --wada-text-primary: oklch(0.314 0.025 26.7);
+    --wada-text-muted: oklch(0.520 0.025 124.3);
+    --wada-accent-primary: oklch(0.554 0.160 26.7);
+    --wada-accent-primary-ink: oklch(0.985 0.004 26.7);
+    --wada-accent-secondary: oklch(0.606 0.109 325.6);
+    --wada-border-subtle: oklch(0.905 0.014 124.3);
+    --wada-border-control: oklch(0.616 0.020 124.3);
+    --wada-focus-ring: oklch(0.586 0.160 26.7);
+  }
+}
+
+/* wada-v1-301 — E-Commerce & Craft Retail | dark | Source: Spectrum Red (#E31F26), Ivory Buff (#EBD3A2), Rainette Green (#8FA071), Aconite Violet (#A36AA5) */
+:root[data-wada-palette="wada-v1-301"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0B0D08;
+  --wada-bg-surface: #151711;
+  --wada-bg-elevated: #1F221B;
+  --wada-text-primary: #E2E7DA;
+  --wada-text-muted: #B3B9AA;
+  --wada-accent-primary: #FF9D93;
+  --wada-accent-primary-ink: #0E0707;
+  --wada-accent-secondary: #B57BB7;
+  --wada-border-subtle: #2B2E27;
+  --wada-border-control: #959B8D;
+  --wada-focus-ring: #C1564D;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-301"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.012 124.3);
+    --wada-bg-surface: oklch(0.200 0.013 124.3);
+    --wada-bg-elevated: oklch(0.245 0.013 124.3);
+    --wada-text-primary: oklch(0.920 0.018 124.3);
+    --wada-text-muted: oklch(0.776 0.022 124.3);
+    --wada-accent-primary: oklch(0.794 0.118 26.7);
+    --wada-accent-primary-ink: oklch(0.140 0.012 26.7);
+    --wada-accent-secondary: oklch(0.662 0.109 325.6);
+    --wada-border-subtle: oklch(0.295 0.013 124.3);
+    --wada-border-control: oklch(0.680 0.020 124.3);
+    --wada-focus-ring: oklch(0.586 0.140 26.7);
+  }
+}
+
+/* wada-v1-313 — E-Commerce & Craft Retail | light | Source: Carmine (#CC1236), Yellow (#FFF200), Diamine Green (#1A7444), Black (#111314) */
+:root[data-wada-palette="wada-v1-313"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F7FBFC;
+  --wada-bg-surface: #EFF3F5;
+  --wada-bg-elevated: #FEFFFF;
+  --wada-text-primary: #111314;
+  --wada-text-muted: #111314;
+  --wada-accent-primary: #B93D45;
+  --wada-accent-primary-ink: #FDF9F9;
+  --wada-accent-secondary: #908900;
+  --wada-border-subtle: #DCE0E3;
+  --wada-border-control: #111314;
+  --wada-focus-ring: #B93D45;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-313"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.004 229.0);
+    --wada-bg-surface: oklch(0.962 0.005 229.0);
+    --wada-bg-elevated: oklch(0.998 0.001 229.0);
+    --wada-text-primary: oklch(0.185 0.004 229.0);
+    --wada-text-muted: oklch(0.185 0.004 229.0);
+    --wada-accent-primary: oklch(0.540 0.160 20.4);
+    --wada-accent-primary-ink: oklch(0.985 0.004 20.4);
+    --wada-accent-secondary: oklch(0.616 0.131 105.7);
+    --wada-border-subtle: oklch(0.905 0.006 229.0);
+    --wada-border-control: oklch(0.185 0.004 229.0);
+    --wada-focus-ring: oklch(0.540 0.160 20.4);
+  }
+}
+
+/* wada-v1-313 — E-Commerce & Craft Retail | dark | Source: Carmine (#CC1236), Yellow (#FFF200), Diamine Green (#1A7444), Black (#111314) */
+:root[data-wada-palette="wada-v1-313"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0A0D0E;
+  --wada-bg-surface: #141718;
+  --wada-bg-elevated: #1E2123;
+  --wada-text-primary: #E5E8E9;
+  --wada-text-muted: #B6B9BA;
+  --wada-accent-primary: #FF9D9C;
+  --wada-accent-primary-ink: #0E0707;
+  --wada-accent-secondary: #F7F186;
+  --wada-border-subtle: #2A2D2F;
+  --wada-border-control: #67696B;
+  --wada-focus-ring: #BF5256;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-313"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.005 229.0);
+    --wada-bg-surface: oklch(0.200 0.005 229.0);
+    --wada-bg-elevated: oklch(0.245 0.006 229.0);
+    --wada-text-primary: oklch(0.928 0.004 229.0);
+    --wada-text-muted: oklch(0.784 0.004 229.0);
+    --wada-accent-primary: oklch(0.796 0.117 20.4);
+    --wada-accent-primary-ink: oklch(0.140 0.012 20.4);
+    --wada-accent-secondary: oklch(0.941 0.130 105.7);
+    --wada-border-subtle: oklch(0.295 0.006 229.0);
+    --wada-border-control: oklch(0.520 0.004 229.0);
+    --wada-focus-ring: oklch(0.580 0.140 20.4);
+  }
+}
+
+/* wada-v1-264 — E-Commerce & Craft Retail | light | Source: Corinthian Pink (#F8B6BA), Red Orange (#DD4027), Dark Greenish Glaucous (#B7C2A9), Cerulian Blue (#0093A5) */
+:root[data-wada-palette="wada-v1-264"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F9FBF7;
+  --wada-bg-surface: #F1F3EF;
+  --wada-bg-elevated: #FEFFFD;
+  --wada-text-primary: #3C2C29;
+  --wada-text-muted: #656C5C;
+  --wada-accent-primary: #BD4430;
+  --wada-accent-primary-ink: #FDF9F8;
+  --wada-accent-secondary: #0093A5;
+  --wada-border-subtle: #DEE1DB;
+  --wada-border-control: #82877B;
+  --wada-focus-ring: #CE533E;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-264"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.005 126.6);
+    --wada-bg-surface: oklch(0.962 0.006 126.6);
+    --wada-bg-elevated: oklch(0.998 0.002 126.6);
+    --wada-text-primary: oklch(0.312 0.025 31.8);
+    --wada-text-muted: oklch(0.520 0.025 126.6);
+    --wada-accent-primary: oklch(0.552 0.160 31.8);
+    --wada-accent-primary-ink: oklch(0.985 0.004 31.8);
+    --wada-accent-secondary: oklch(0.608 0.105 209.9);
+    --wada-border-subtle: oklch(0.905 0.008 126.6);
+    --wada-border-control: oklch(0.616 0.020 126.6);
+    --wada-focus-ring: oklch(0.600 0.160 31.8);
+  }
+}
+
+/* wada-v1-264 — E-Commerce & Craft Retail | dark | Source: Corinthian Pink (#F8B6BA), Red Orange (#DD4027), Dark Greenish Glaucous (#B7C2A9), Cerulian Blue (#0093A5) */
+:root[data-wada-palette="wada-v1-264"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0B0D0A;
+  --wada-bg-surface: #151713;
+  --wada-bg-elevated: #1F211D;
+  --wada-text-primary: #E1E7DA;
+  --wada-text-muted: #B9C0B1;
+  --wada-accent-primary: #FF9D8A;
+  --wada-accent-primary-ink: #0E0706;
+  --wada-accent-secondary: #189AAD;
+  --wada-border-subtle: #2C2D29;
+  --wada-border-control: #BAC0B2;
+  --wada-focus-ring: #C55B48;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-264"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.006 126.6);
+    --wada-bg-surface: oklch(0.200 0.007 126.6);
+    --wada-bg-elevated: oklch(0.245 0.007 126.6);
+    --wada-text-primary: oklch(0.919 0.018 126.6);
+    --wada-text-muted: oklch(0.799 0.022 126.6);
+    --wada-accent-primary: oklch(0.792 0.121 31.8);
+    --wada-accent-primary-ink: oklch(0.140 0.012 31.8);
+    --wada-accent-secondary: oklch(0.632 0.105 209.9);
+    --wada-border-subtle: oklch(0.295 0.007 126.6);
+    --wada-border-control: oklch(0.799 0.020 126.6);
+    --wada-focus-ring: oklch(0.600 0.140 31.8);
+  }
+}
+
+/* wada-v1-219 — E-Commerce & Craft Retail | light | Source: Jasper Red (#EB5324), Chromium Green (#719470), Dusky Green (#004F46) */
+:root[data-wada-palette="wada-v1-219"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F7FCF6;
+  --wada-bg-surface: #EEF4EE;
+  --wada-bg-elevated: #FDFFFD;
+  --wada-text-primary: #203330;
+  --wada-text-muted: #606C5F;
+  --wada-accent-primary: #BB4421;
+  --wada-accent-primary-ink: #FDF9F8;
+  --wada-accent-secondary: #004F46;
+  --wada-border-subtle: #DAE2DA;
+  --wada-border-control: #808A7F;
+  --wada-focus-ring: #D45B39;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-219"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.009 144.1);
+    --wada-bg-surface: oklch(0.962 0.011 144.1);
+    --wada-bg-elevated: oklch(0.998 0.003 144.1);
+    --wada-text-primary: oklch(0.304 0.025 181.9);
+    --wada-text-muted: oklch(0.518 0.025 144.1);
+    --wada-accent-primary: oklch(0.547 0.160 36.6);
+    --wada-accent-primary-ink: oklch(0.985 0.004 36.6);
+    --wada-accent-secondary: oklch(0.384 0.069 181.9);
+    --wada-border-subtle: oklch(0.905 0.014 144.1);
+    --wada-border-control: oklch(0.622 0.020 144.1);
+    --wada-focus-ring: oklch(0.619 0.160 36.6);
+  }
+}
+
+/* wada-v1-219 — E-Commerce & Craft Retail | dark | Source: Jasper Red (#EB5324), Chromium Green (#719470), Dusky Green (#004F46) */
+:root[data-wada-palette="wada-v1-219"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #090D09;
+  --wada-bg-surface: #131813;
+  --wada-bg-elevated: #1D221D;
+  --wada-text-primary: #E0EADF;
+  --wada-text-muted: #B0BCAF;
+  --wada-accent-primary: #FF9F84;
+  --wada-accent-primary-ink: #0E0806;
+  --wada-accent-secondary: #57988D;
+  --wada-border-subtle: #292E29;
+  --wada-border-control: #828D82;
+  --wada-focus-ring: #D36A4C;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-219"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.011 144.1);
+    --wada-bg-surface: oklch(0.200 0.012 144.1);
+    --wada-bg-elevated: oklch(0.245 0.013 144.1);
+    --wada-text-primary: oklch(0.926 0.018 144.1);
+    --wada-text-muted: oklch(0.782 0.022 144.1);
+    --wada-accent-primary: oklch(0.795 0.121 36.6);
+    --wada-accent-primary-ink: oklch(0.140 0.012 36.6);
+    --wada-accent-secondary: oklch(0.632 0.069 181.9);
+    --wada-border-subtle: oklch(0.295 0.013 144.1);
+    --wada-border-control: oklch(0.630 0.020 144.1);
+    --wada-focus-ring: oklch(0.643 0.140 36.6);
+  }
+}
+
+/* wada-v1-126 — Hospitality, Coffee & F&B | light | Source: Ivory Buff (#EBD3A2), Yellow Ocher (#E2B540), Deep Lyons Blue (#1C4286) */
+:root[data-wada-palette="wada-v1-126"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #FDFAF3;
+  --wada-bg-surface: #F6F2EA;
+  --wada-bg-elevated: #FFFEFD;
+  --wada-text-primary: #282F3C;
+  --wada-text-muted: #706859;
+  --wada-accent-primary: #896800;
+  --wada-accent-primary-ink: #FBFAF7;
+  --wada-accent-secondary: #1C4286;
+  --wada-border-subtle: #E4DFD5;
+  --wada-border-control: #8B8478;
+  --wada-focus-ring: #A07A00;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-126"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.010 84.8);
+    --wada-bg-surface: oklch(0.962 0.011 84.8);
+    --wada-bg-elevated: oklch(0.998 0.002 84.8);
+    --wada-text-primary: oklch(0.305 0.025 261.0);
+    --wada-text-muted: oklch(0.520 0.025 84.8);
+    --wada-accent-primary: oklch(0.536 0.110 87.1);
+    --wada-accent-primary-ink: oklch(0.985 0.004 87.1);
+    --wada-accent-secondary: oklch(0.393 0.122 261.0);
+    --wada-border-subtle: oklch(0.905 0.015 84.8);
+    --wada-border-control: oklch(0.616 0.020 84.8);
+    --wada-focus-ring: oklch(0.600 0.123 87.1);
+  }
+}
+
+/* wada-v1-126 — Hospitality, Coffee & F&B | dark | Source: Ivory Buff (#EBD3A2), Yellow Ocher (#E2B540), Deep Lyons Blue (#1C4286) */
+:root[data-wada-palette="wada-v1-126"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0E0C07;
+  --wada-bg-surface: #191610;
+  --wada-bg-elevated: #232019;
+  --wada-text-primary: #EBE5D8;
+  --wada-text-muted: #DCD5C6;
+  --wada-accent-primary: #E2B540;
+  --wada-accent-primary-ink: #0B0905;
+  --wada-accent-secondary: #638ED9;
+  --wada-border-subtle: #302C25;
+  --wada-border-control: #DCD5C7;
+  --wada-focus-ring: #E2B540;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-126"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.012 84.8);
+    --wada-bg-surface: oklch(0.200 0.013 84.8);
+    --wada-bg-elevated: oklch(0.245 0.014 84.8);
+    --wada-text-primary: oklch(0.923 0.018 84.8);
+    --wada-text-muted: oklch(0.875 0.022 84.8);
+    --wada-accent-primary: oklch(0.793 0.140 87.1);
+    --wada-accent-primary-ink: oklch(0.140 0.012 87.1);
+    --wada-accent-secondary: oklch(0.648 0.122 261.0);
+    --wada-border-subtle: oklch(0.295 0.014 84.8);
+    --wada-border-control: oklch(0.875 0.020 84.8);
+    --wada-focus-ring: oklch(0.793 0.140 87.1);
+  }
+}
+
+/* wada-v1-140 — Hospitality, Coffee & F&B | light | Source: Golden Yellow (#F3A257), Antwarp Blue (#007190), Slate Color (#34454C) */
+:root[data-wada-palette="wada-v1-140"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F7FBFC;
+  --wada-bg-surface: #EFF3F5;
+  --wada-bg-elevated: #FEFFFF;
+  --wada-text-primary: #223239;
+  --wada-text-muted: #34454C;
+  --wada-accent-primary: #A35C00;
+  --wada-accent-primary-ink: #FCF9F7;
+  --wada-accent-secondary: #007190;
+  --wada-border-subtle: #DCE0E3;
+  --wada-border-control: #37444A;
+  --wada-focus-ring: #BA6D18;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-140"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.004 225.0);
+    --wada-bg-surface: oklch(0.962 0.005 225.0);
+    --wada-bg-elevated: oklch(0.998 0.001 225.0);
+    --wada-text-primary: oklch(0.307 0.025 225.0);
+    --wada-text-muted: oklch(0.379 0.025 225.0);
+    --wada-accent-primary: oklch(0.544 0.126 61.6);
+    --wada-accent-primary-ink: oklch(0.985 0.004 61.6);
+    --wada-accent-secondary: oklch(0.511 0.097 225.3);
+    --wada-border-subtle: oklch(0.905 0.006 225.0);
+    --wada-border-control: oklch(0.379 0.020 225.0);
+    --wada-focus-ring: oklch(0.608 0.132 61.6);
+  }
+}
+
+/* wada-v1-140 — Hospitality, Coffee & F&B | dark | Source: Golden Yellow (#F3A257), Antwarp Blue (#007190), Slate Color (#34454C) */
+:root[data-wada-palette="wada-v1-140"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0A0D0E;
+  --wada-bg-surface: #141718;
+  --wada-bg-elevated: #1E2122;
+  --wada-text-primary: #DBEAF0;
+  --wada-text-muted: #A8B9C1;
+  --wada-accent-primary: #F6A55A;
+  --wada-accent-primary-ink: #0D0805;
+  --wada-accent-secondary: #3E98B9;
+  --wada-border-subtle: #2A2D2F;
+  --wada-border-control: #5D6C72;
+  --wada-focus-ring: #F3A257;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-140"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.005 225.0);
+    --wada-bg-surface: oklch(0.200 0.005 225.0);
+    --wada-bg-elevated: oklch(0.245 0.006 225.0);
+    --wada-text-primary: oklch(0.928 0.018 225.0);
+    --wada-text-muted: oklch(0.776 0.022 225.0);
+    --wada-accent-primary: oklch(0.786 0.132 61.6);
+    --wada-accent-primary-ink: oklch(0.140 0.012 61.6);
+    --wada-accent-secondary: oklch(0.640 0.097 225.3);
+    --wada-border-subtle: oklch(0.295 0.006 225.0);
+    --wada-border-control: oklch(0.520 0.020 225.0);
+    --wada-focus-ring: oklch(0.778 0.132 61.6);
+  }
+}
+
+/* wada-v1-141 — Hospitality, Coffee & F&B | light | Source: Orange (#F37420), Yellow Green (#AFD472), Dark Tyrian Blue (#12354E) */
+:root[data-wada-palette="wada-v1-141"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F6FBFF;
+  --wada-bg-surface: #EDF3F9;
+  --wada-bg-elevated: #FEFEFF;
+  --wada-text-primary: #23303A;
+  --wada-text-muted: #27343E;
+  --wada-accent-primary: #B24E00;
+  --wada-accent-primary-ink: #FCF9F8;
+  --wada-accent-secondary: #6F902C;
+  --wada-border-subtle: #D9E1E8;
+  --wada-border-control: #29333C;
+  --wada-focus-ring: #CF6015;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-141"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.008 243.1);
+    --wada-bg-surface: oklch(0.962 0.010 243.1);
+    --wada-bg-elevated: oklch(0.998 0.001 243.1);
+    --wada-text-primary: oklch(0.301 0.025 243.1);
+    --wada-text-muted: oklch(0.317 0.025 243.1);
+    --wada-accent-primary: oklch(0.544 0.148 48.0);
+    --wada-accent-primary-ink: oklch(0.985 0.004 48.0);
+    --wada-accent-secondary: oklch(0.608 0.132 126.1);
+    --wada-border-subtle: oklch(0.905 0.013 243.1);
+    --wada-border-control: oklch(0.317 0.020 243.1);
+    --wada-focus-ring: oklch(0.616 0.160 48.0);
+  }
+}
+
+/* wada-v1-141 — Hospitality, Coffee & F&B | dark | Source: Orange (#F37420), Yellow Green (#AFD472), Dark Tyrian Blue (#12354E) */
+:root[data-wada-palette="wada-v1-141"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #090D10;
+  --wada-bg-surface: #12171B;
+  --wada-bg-elevated: #1C2126;
+  --wada-text-primary: #DDE9F3;
+  --wada-text-muted: #ABB8C3;
+  --wada-accent-primary: #FFA170;
+  --wada-accent-primary-ink: #0D0806;
+  --wada-accent-secondary: #AFD474;
+  --wada-border-subtle: #282D32;
+  --wada-border-control: #5F6B74;
+  --wada-focus-ring: #E3804A;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-141"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.010 243.1);
+    --wada-bg-surface: oklch(0.200 0.011 243.1);
+    --wada-bg-elevated: oklch(0.245 0.012 243.1);
+    --wada-text-primary: oklch(0.928 0.018 243.1);
+    --wada-text-muted: oklch(0.776 0.022 243.1);
+    --wada-accent-primary: oklch(0.794 0.129 48.0);
+    --wada-accent-primary-ink: oklch(0.140 0.012 48.0);
+    --wada-accent-secondary: oklch(0.821 0.130 126.1);
+    --wada-border-subtle: oklch(0.295 0.012 243.1);
+    --wada-border-control: oklch(0.520 0.020 243.1);
+    --wada-focus-ring: oklch(0.698 0.140 48.0);
+  }
+}
+
+/* wada-v1-144 — Hospitality, Coffee & F&B | light | Source: Rosolanc Purple (#B73F74), Orange (#F37420), Black (#111314) */
+:root[data-wada-palette="wada-v1-144"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F7FBFC;
+  --wada-bg-surface: #EFF3F5;
+  --wada-bg-elevated: #FEFFFF;
+  --wada-text-primary: #111314;
+  --wada-text-muted: #111314;
+  --wada-accent-primary: #B24E00;
+  --wada-accent-primary-ink: #FCF9F8;
+  --wada-accent-secondary: #AF4974;
+  --wada-border-subtle: #DCE0E3;
+  --wada-border-control: #111314;
+  --wada-focus-ring: #CF6015;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-144"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.004 229.0);
+    --wada-bg-surface: oklch(0.962 0.005 229.0);
+    --wada-bg-elevated: oklch(0.998 0.001 229.0);
+    --wada-text-primary: oklch(0.185 0.004 229.0);
+    --wada-text-muted: oklch(0.185 0.004 229.0);
+    --wada-accent-primary: oklch(0.544 0.148 48.0);
+    --wada-accent-primary-ink: oklch(0.985 0.004 48.0);
+    --wada-accent-secondary: oklch(0.551 0.140 356.5);
+    --wada-border-subtle: oklch(0.905 0.006 229.0);
+    --wada-border-control: oklch(0.185 0.004 229.0);
+    --wada-focus-ring: oklch(0.616 0.160 48.0);
+  }
+}
+
+/* wada-v1-144 — Hospitality, Coffee & F&B | dark | Source: Rosolanc Purple (#B73F74), Orange (#F37420), Black (#111314) */
+:root[data-wada-palette="wada-v1-144"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0A0D0E;
+  --wada-bg-surface: #141718;
+  --wada-bg-elevated: #1E2123;
+  --wada-text-primary: #E5E8E9;
+  --wada-text-muted: #B6B9BA;
+  --wada-accent-primary: #FFA170;
+  --wada-accent-primary-ink: #0D0806;
+  --wada-accent-secondary: #D16F95;
+  --wada-border-subtle: #2A2D2F;
+  --wada-border-control: #67696B;
+  --wada-focus-ring: #E3804A;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-144"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.005 229.0);
+    --wada-bg-surface: oklch(0.200 0.005 229.0);
+    --wada-bg-elevated: oklch(0.245 0.006 229.0);
+    --wada-text-primary: oklch(0.928 0.004 229.0);
+    --wada-text-muted: oklch(0.784 0.004 229.0);
+    --wada-accent-primary: oklch(0.794 0.129 48.0);
+    --wada-accent-primary-ink: oklch(0.140 0.012 48.0);
+    --wada-accent-secondary: oklch(0.663 0.130 356.5);
+    --wada-border-subtle: oklch(0.295 0.006 229.0);
+    --wada-border-control: oklch(0.520 0.004 229.0);
+    --wada-focus-ring: oklch(0.698 0.140 48.0);
+  }
+}
+
+/* wada-v1-145 — Hospitality, Coffee & F&B | light | Source: Brown (#7C4226), Citron Yellow (#B2B73E), Dull Violet Black (#1E0E3F) */
+:root[data-wada-palette="wada-v1-145"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #FAF9FF;
+  --wada-bg-surface: #F2F1FB;
+  --wada-bg-elevated: #FEFEFF;
+  --wada-text-primary: #1B1926;
+  --wada-text-muted: #1B1926;
+  --wada-accent-primary: #6E7100;
+  --wada-accent-primary-ink: #FAFAF7;
+  --wada-accent-secondary: #7C4226;
+  --wada-border-subtle: #E0DEEB;
+  --wada-border-control: #1B1924;
+  --wada-focus-ring: #818400;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-145"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.008 292.8);
+    --wada-bg-surface: oklch(0.962 0.014 292.8);
+    --wada-bg-elevated: oklch(0.998 0.001 292.8);
+    --wada-text-primary: oklch(0.221 0.025 292.8);
+    --wada-text-muted: oklch(0.221 0.025 292.8);
+    --wada-accent-primary: oklch(0.528 0.117 111.6);
+    --wada-accent-primary-ink: oklch(0.985 0.004 111.6);
+    --wada-accent-secondary: oklch(0.445 0.090 45.4);
+    --wada-border-subtle: oklch(0.905 0.018 292.8);
+    --wada-border-control: oklch(0.221 0.020 292.8);
+    --wada-focus-ring: oklch(0.592 0.131 111.6);
+  }
+}
+
+/* wada-v1-145 — Hospitality, Coffee & F&B | dark | Source: Brown (#7C4226), Citron Yellow (#B2B73E), Dull Violet Black (#1E0E3F) */
+:root[data-wada-palette="wada-v1-145"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0C0B12;
+  --wada-bg-surface: #16151D;
+  --wada-bg-elevated: #211F28;
+  --wada-text-primary: #E7E5F3;
+  --wada-text-muted: #B9B6C6;
+  --wada-accent-primary: #B9BF49;
+  --wada-accent-primary-ink: #090A05;
+  --wada-accent-secondary: #BF7F62;
+  --wada-border-subtle: #2D2B34;
+  --wada-border-control: #696774;
+  --wada-focus-ring: #B2B740;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-145"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.014 292.8);
+    --wada-bg-surface: oklch(0.200 0.016 292.8);
+    --wada-bg-elevated: oklch(0.245 0.017 292.8);
+    --wada-text-primary: oklch(0.928 0.018 292.8);
+    --wada-text-muted: oklch(0.784 0.022 292.8);
+    --wada-accent-primary: oklch(0.777 0.140 111.6);
+    --wada-accent-primary-ink: oklch(0.140 0.012 111.6);
+    --wada-accent-secondary: oklch(0.656 0.090 45.4);
+    --wada-border-subtle: oklch(0.295 0.017 292.8);
+    --wada-border-control: oklch(0.520 0.020 292.8);
+    --wada-focus-ring: oklch(0.753 0.140 111.6);
+  }
+}
+
+/* wada-v1-298 — Portfolio & Creative Studio | light | Source: Raw Sienna (#BB7125), Lemon Yellow (#F8ED43), Peach Red (#F15A30), Black (#111314) */
+:root[data-wada-palette="wada-v1-298"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F7FBFC;
+  --wada-bg-surface: #EFF3F5;
+  --wada-bg-elevated: #FEFFFF;
+  --wada-text-primary: #111314;
+  --wada-text-muted: #111314;
+  --wada-accent-primary: #BC4524;
+  --wada-accent-primary-ink: #FDF9F8;
+  --wada-accent-secondary: #908900;
+  --wada-border-subtle: #DCE0E3;
+  --wada-border-control: #111314;
+  --wada-focus-ring: #D25939;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-298"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.004 229.0);
+    --wada-bg-surface: oklch(0.962 0.005 229.0);
+    --wada-bg-elevated: oklch(0.998 0.001 229.0);
+    --wada-text-primary: oklch(0.185 0.004 229.0);
+    --wada-text-muted: oklch(0.185 0.004 229.0);
+    --wada-accent-primary: oklch(0.549 0.160 36.0);
+    --wada-accent-primary-ink: oklch(0.985 0.004 36.0);
+    --wada-accent-secondary: oklch(0.616 0.131 105.6);
+    --wada-border-subtle: oklch(0.905 0.006 229.0);
+    --wada-border-control: oklch(0.185 0.004 229.0);
+    --wada-focus-ring: oklch(0.613 0.160 36.0);
+  }
+}
+
+/* wada-v1-298 — Portfolio & Creative Studio | dark | Source: Raw Sienna (#BB7125), Lemon Yellow (#F8ED43), Peach Red (#F15A30), Black (#111314) */
+:root[data-wada-palette="wada-v1-298"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0A0D0E;
+  --wada-bg-surface: #141718;
+  --wada-bg-elevated: #1E2123;
+  --wada-text-primary: #E5E8E9;
+  --wada-text-muted: #B6B9BA;
+  --wada-accent-primary: #FF9D82;
+  --wada-accent-primary-ink: #0E0806;
+  --wada-accent-secondary: #F3EC81;
+  --wada-border-subtle: #2A2D2F;
+  --wada-border-control: #67696B;
+  --wada-focus-ring: #DA7053;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-298"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.005 229.0);
+    --wada-bg-surface: oklch(0.200 0.005 229.0);
+    --wada-bg-elevated: oklch(0.245 0.006 229.0);
+    --wada-text-primary: oklch(0.928 0.004 229.0);
+    --wada-text-muted: oklch(0.784 0.004 229.0);
+    --wada-accent-primary: oklch(0.789 0.124 36.0);
+    --wada-accent-primary-ink: oklch(0.140 0.012 36.0);
+    --wada-accent-secondary: oklch(0.927 0.130 105.6);
+    --wada-border-subtle: oklch(0.295 0.006 229.0);
+    --wada-border-control: oklch(0.520 0.004 229.0);
+    --wada-focus-ring: oklch(0.661 0.140 36.0);
+  }
+}
+
+/* wada-v1-295 — Portfolio & Creative Studio | light | Source: Cream Yellow (#FDBF68), Yellow (#FFF200), Blue (#006EB8), Dull Violet Black (#1E0E3F) */
+:root[data-wada-palette="wada-v1-295"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #FAF9FF;
+  --wada-bg-surface: #F2F1FB;
+  --wada-bg-elevated: #FEFEFF;
+  --wada-text-primary: #1B1926;
+  --wada-text-muted: #1B1926;
+  --wada-accent-primary: #756E00;
+  --wada-accent-primary-ink: #FAFAF7;
+  --wada-accent-secondary: #076EB7;
+  --wada-border-subtle: #E0DEEB;
+  --wada-border-control: #1B1924;
+  --wada-focus-ring: #898100;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-295"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.008 292.8);
+    --wada-bg-surface: oklch(0.962 0.014 292.8);
+    --wada-bg-elevated: oklch(0.998 0.001 292.8);
+    --wada-text-primary: oklch(0.221 0.025 292.8);
+    --wada-text-muted: oklch(0.221 0.025 292.8);
+    --wada-accent-primary: oklch(0.528 0.112 105.7);
+    --wada-accent-primary-ink: oklch(0.985 0.004 105.7);
+    --wada-accent-secondary: oklch(0.526 0.140 248.3);
+    --wada-border-subtle: oklch(0.905 0.018 292.8);
+    --wada-border-control: oklch(0.221 0.020 292.8);
+    --wada-focus-ring: oklch(0.592 0.126 105.7);
+  }
+}
+
+/* wada-v1-295 — Portfolio & Creative Studio | dark | Source: Cream Yellow (#FDBF68), Yellow (#FFF200), Blue (#006EB8), Dull Violet Black (#1E0E3F) */
+:root[data-wada-palette="wada-v1-295"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0C0B12;
+  --wada-bg-surface: #16151D;
+  --wada-bg-elevated: #211F28;
+  --wada-text-primary: #E7E5F3;
+  --wada-text-muted: #B9B6C6;
+  --wada-accent-primary: #F8F17B;
+  --wada-accent-primary-ink: #0A0905;
+  --wada-accent-secondary: #4391D6;
+  --wada-border-subtle: #2D2B34;
+  --wada-border-control: #696774;
+  --wada-focus-ring: #F8F17B;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-295"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.014 292.8);
+    --wada-bg-surface: oklch(0.200 0.016 292.8);
+    --wada-bg-elevated: oklch(0.245 0.017 292.8);
+    --wada-text-primary: oklch(0.928 0.018 292.8);
+    --wada-text-muted: oklch(0.784 0.022 292.8);
+    --wada-accent-primary: oklch(0.941 0.140 105.7);
+    --wada-accent-primary-ink: oklch(0.140 0.012 105.7);
+    --wada-accent-secondary: oklch(0.638 0.130 248.3);
+    --wada-border-subtle: oklch(0.295 0.017 292.8);
+    --wada-border-control: oklch(0.520 0.020 292.8);
+    --wada-focus-ring: oklch(0.941 0.140 105.7);
+  }
+}
+
+/* wada-v1-289 — Portfolio & Creative Studio | light | Source: Lemon Yellow (#F8ED43), Light Green Yellow (#C7D14F), Violet Blue (#40456A), Dull Violet Black (#1E0E3F) */
+:root[data-wada-palette="wada-v1-289"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F9FAFF;
+  --wada-bg-surface: #F0F2F9;
+  --wada-bg-elevated: #FEFEFF;
+  --wada-text-primary: #1B1926;
+  --wada-text-muted: #454756;
+  --wada-accent-primary: #756E00;
+  --wada-accent-primary-ink: #FAFAF7;
+  --wada-accent-secondary: #868D00;
+  --wada-border-subtle: #DDDFE9;
+  --wada-border-control: #454853;
+  --wada-focus-ring: #898100;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-289"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.007 277.3);
+    --wada-bg-surface: oklch(0.962 0.010 277.3);
+    --wada-bg-elevated: oklch(0.998 0.001 277.3);
+    --wada-text-primary: oklch(0.221 0.025 292.8);
+    --wada-text-muted: oklch(0.403 0.025 277.3);
+    --wada-accent-primary: oklch(0.528 0.112 105.6);
+    --wada-accent-primary-ink: oklch(0.985 0.004 105.6);
+    --wada-accent-secondary: oklch(0.616 0.138 113.4);
+    --wada-border-subtle: oklch(0.905 0.013 277.3);
+    --wada-border-control: oklch(0.403 0.020 277.3);
+    --wada-focus-ring: oklch(0.592 0.126 105.6);
+  }
+}
+
+/* wada-v1-289 — Portfolio & Creative Studio | dark | Source: Lemon Yellow (#F8ED43), Light Green Yellow (#C7D14F), Violet Blue (#40456A), Dull Violet Black (#1E0E3F) */
+:root[data-wada-palette="wada-v1-289"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0B0C11;
+  --wada-bg-surface: #15161B;
+  --wada-bg-elevated: #1F2026;
+  --wada-text-primary: #E4E6F4;
+  --wada-text-muted: #B5B8C7;
+  --wada-accent-primary: #F4EC77;
+  --wada-accent-primary-ink: #0A0905;
+  --wada-accent-secondary: #C7D067;
+  --wada-border-subtle: #2B2C33;
+  --wada-border-control: #666875;
+  --wada-focus-ring: #F4EC77;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-289"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.011 277.3);
+    --wada-bg-surface: oklch(0.200 0.011 277.3);
+    --wada-bg-elevated: oklch(0.245 0.012 277.3);
+    --wada-text-primary: oklch(0.928 0.018 277.3);
+    --wada-text-muted: oklch(0.784 0.022 277.3);
+    --wada-accent-primary: oklch(0.927 0.140 105.6);
+    --wada-accent-primary-ink: oklch(0.140 0.012 105.6);
+    --wada-accent-secondary: oklch(0.828 0.130 113.4);
+    --wada-border-subtle: oklch(0.295 0.012 277.3);
+    --wada-border-control: oklch(0.520 0.020 277.3);
+    --wada-focus-ring: oklch(0.927 0.140 105.6);
+  }
+}
+
+/* wada-v1-265 — Portfolio & Creative Studio | light | Source: Old Rose (#D46D7A), Apricot Yellow (#FFDD00), Olive Yellow (#A6A159), Dull Violet Black (#1E0E3F) */
+:root[data-wada-palette="wada-v1-265"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #FAF9FF;
+  --wada-bg-surface: #F2F1FB;
+  --wada-bg-elevated: #FEFEFF;
+  --wada-text-primary: #1B1926;
+  --wada-text-muted: #1B1926;
+  --wada-accent-primary: #7C6B00;
+  --wada-accent-primary-ink: #FBFAF7;
+  --wada-accent-secondary: #CC6673;
+  --wada-border-subtle: #E0DEEB;
+  --wada-border-control: #1B1924;
+  --wada-focus-ring: #948000;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-265"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.008 292.8);
+    --wada-bg-surface: oklch(0.962 0.014 292.8);
+    --wada-bg-elevated: oklch(0.998 0.001 292.8);
+    --wada-text-primary: oklch(0.221 0.025 292.8);
+    --wada-text-muted: oklch(0.221 0.025 292.8);
+    --wada-accent-primary: oklch(0.528 0.109 97.9);
+    --wada-accent-primary-ink: oklch(0.985 0.004 97.9);
+    --wada-accent-secondary: oklch(0.633 0.130 13.4);
+    --wada-border-subtle: oklch(0.905 0.018 292.8);
+    --wada-border-control: oklch(0.221 0.020 292.8);
+    --wada-focus-ring: oklch(0.600 0.124 97.9);
+  }
+}
+
+/* wada-v1-265 — Portfolio & Creative Studio | dark | Source: Old Rose (#D46D7A), Apricot Yellow (#FFDD00), Olive Yellow (#A6A159), Dull Violet Black (#1E0E3F) */
+:root[data-wada-palette="wada-v1-265"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0C0B12;
+  --wada-bg-surface: #16151D;
+  --wada-bg-elevated: #211F28;
+  --wada-text-primary: #E7E5F3;
+  --wada-text-muted: #B9B6C6;
+  --wada-accent-primary: #F6DE68;
+  --wada-accent-primary-ink: #0A0905;
+  --wada-accent-secondary: #D46D7A;
+  --wada-border-subtle: #2D2B34;
+  --wada-border-control: #696774;
+  --wada-focus-ring: #F6DE68;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-265"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.014 292.8);
+    --wada-bg-surface: oklch(0.200 0.016 292.8);
+    --wada-bg-elevated: oklch(0.245 0.017 292.8);
+    --wada-text-primary: oklch(0.928 0.018 292.8);
+    --wada-text-muted: oklch(0.784 0.022 292.8);
+    --wada-accent-primary: oklch(0.899 0.140 97.9);
+    --wada-accent-primary-ink: oklch(0.140 0.012 97.9);
+    --wada-accent-secondary: oklch(0.657 0.130 13.4);
+    --wada-border-subtle: oklch(0.295 0.017 292.8);
+    --wada-border-control: oklch(0.520 0.020 292.8);
+    --wada-focus-ring: oklch(0.899 0.140 97.9);
+  }
+}
+
+/* wada-v1-276 — Portfolio & Creative Studio | light | Source: Eosine Pink (#F37F94), Seashell Pink (#FDD4BD), Yellow Green (#AFD472), Black (#111314) */
+:root[data-wada-palette="wada-v1-276"][data-theme="light"] {
+  color-scheme: light;
+  --wada-bg-canvas: #F7FBFC;
+  --wada-bg-surface: #EFF3F5;
+  --wada-bg-elevated: #FEFFFF;
+  --wada-text-primary: #111314;
+  --wada-text-muted: #111314;
+  --wada-accent-primary: #B5485F;
+  --wada-accent-primary-ink: #FDF9F9;
+  --wada-accent-secondary: #6F902C;
+  --wada-border-subtle: #DCE0E3;
+  --wada-border-control: #111314;
+  --wada-focus-ring: #CB5B72;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-276"][data-theme="light"] {
+    --wada-bg-canvas: oklch(0.985 0.004 229.0);
+    --wada-bg-surface: oklch(0.962 0.005 229.0);
+    --wada-bg-elevated: oklch(0.998 0.001 229.0);
+    --wada-text-primary: oklch(0.185 0.004 229.0);
+    --wada-text-muted: oklch(0.185 0.004 229.0);
+    --wada-accent-primary: oklch(0.552 0.143 9.8);
+    --wada-accent-primary-ink: oklch(0.985 0.004 9.8);
+    --wada-accent-secondary: oklch(0.608 0.132 126.1);
+    --wada-border-subtle: oklch(0.905 0.006 229.0);
+    --wada-border-control: oklch(0.185 0.004 229.0);
+    --wada-focus-ring: oklch(0.616 0.143 9.8);
+  }
+}
+
+/* wada-v1-276 — Portfolio & Creative Studio | dark | Source: Eosine Pink (#F37F94), Seashell Pink (#FDD4BD), Yellow Green (#AFD472), Black (#111314) */
+:root[data-wada-palette="wada-v1-276"][data-theme="dark"] {
+  color-scheme: dark;
+  --wada-bg-canvas: #0A0D0E;
+  --wada-bg-surface: #141718;
+  --wada-bg-elevated: #1E2123;
+  --wada-text-primary: #E5E8E9;
+  --wada-text-muted: #B6B9BA;
+  --wada-accent-primary: #FF9BAB;
+  --wada-accent-primary-ink: #0E0708;
+  --wada-accent-secondary: #AFD474;
+  --wada-border-subtle: #2A2D2F;
+  --wada-border-control: #67696B;
+  --wada-focus-ring: #F28094;
+}
+@supports (color: oklch(0 0 0)) {
+  :root[data-wada-palette="wada-v1-276"][data-theme="dark"] {
+    --wada-bg-canvas: oklch(0.155 0.005 229.0);
+    --wada-bg-surface: oklch(0.200 0.005 229.0);
+    --wada-bg-elevated: oklch(0.245 0.006 229.0);
+    --wada-text-primary: oklch(0.928 0.004 229.0);
+    --wada-text-muted: oklch(0.784 0.004 229.0);
+    --wada-accent-primary: oklch(0.796 0.121 9.8);
+    --wada-accent-primary-ink: oklch(0.140 0.012 9.8);
+    --wada-accent-secondary: oklch(0.821 0.130 126.1);
+    --wada-border-subtle: oklch(0.295 0.006 229.0);
+    --wada-border-control: oklch(0.520 0.004 229.0);
+    --wada-focus-ring: oklch(0.732 0.140 9.8);
+  }
+}

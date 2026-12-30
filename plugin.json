@@ -1,0 +1,18 @@
+{
+  "name": "ultimate-standard",
+  "displayName": "Ultimate Standard",
+  "version": "1.0.0",
+  "description": "One ICM-architected engineering and UI/UX super-standard plugin unifying 5 domain pillars, 9 design frameworks, 7 slash-only audit/review commands, and zero-dependency P0 auditors.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/ui-audit audit this frontend with the 100-point rubric and audit-p0.mjs",
+    "/jobs-review run the 4-part subtraction and clarity gate on this flow",
+    "/ship-gate run a full-stack security, database, and compliance pre-ship audit"
+  ],
+  "author": {
+    "name": "Christopher Setiawan",
+    "url": "https://github.com/christophersetiawan-archon"
+  },
+  "homepage": "https://github.com/christophersetiawan-archon/ultimate-standard",
+  "repository": "https://github.com/christophersetiawan-archon/ultimate-standard"
+}
